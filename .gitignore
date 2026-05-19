@@ -1,0 +1,30 @@
+# Dependencias
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Archivos de build
+dist/
+build/
+client/dist/
+
+# Variables de entorno (contienen credenciales)
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Archivos de video (demo)
+*.mp4
+*.webm
+*.mov
+*.avi
